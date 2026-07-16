@@ -22,8 +22,7 @@ The **E-Commerce Sales Dashboard** is a powerful and intuitive dashboard built u
 If you have any questions, feedback, or collaboration opportunities, feel free to get in touch with me.
 
 - 📧 Email: princeguraru9693@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/https://www.linkedin.com/in/https://www.linkedin.com/in/prince-kumar-273b7441a/
-- 💻 GitHub: https://github.com/Prince95086
+- 💼 LinkedIn: https://www.linkedin.com/in/https://www.linkedin.com/in/prince-kumar-273b7441a/
 
 ---
 
@@ -38,4 +37,4 @@ Information Technology Student | Power BI | Data Analytics | SQL
 ### 🌐 Connect with Me
 
 - GitHub: https://github.com/Prince95086
-- LinkedIn: https://www.linkedin.com/in/[your-linkedin-profile](https://www.linkedin.com/in/https://www.linkedin.com/in/prince-kumar-273b7441a/
+- LinkedIn: https://www.linkedin.com/in/https://www.linkedin.com/in/prince-kumar-273b7441a/
