@@ -1,39 +1,107 @@
-# 📊 E-Commerce Sales Dashboard - Power BI
+📊 E-Commerce Sales Dashboard - Power BI
+
 Welcome to my Power BI portfolio repository!
 
-This repository contains my Power BI dashboard projects that demonstrate my skills in data visualization, business intelligence, data modeling, Power Query, and DAX. Each project focuses on transforming raw data into interactive dashboards that provide meaningful business insights.
+This repository showcases my E-Commerce Sales Dashboard, developed using Microsoft Power BI. The project demonstrates my skills in data visualization, business intelligence, Power Query, DAX, data modeling, and dashboard design by transforming sales data into meaningful business insights through interactive dashboards.
 
-## 👨‍💻 About Me
+👨‍💻 About Me
 
 I am Prince Kumar, an Information Technology student with a strong interest in Data Analytics and Business Intelligence. I enjoy transforming raw data into meaningful insights by creating interactive dashboards using Microsoft Power BI.
 
-This repository showcases my Power BI projects, demonstrating my skills in data visualization, Power Query, DAX, data modeling, and dashboard design. I am continuously learning and building projects to improve my analytical and problem-solving skills.
+This repository highlights my Power BI projects, showcasing my expertise in Power Query, DAX, Data Modeling, KPI Development, and Dashboard Design while continuously improving my analytical and problem-solving skills.
 
-## 📊 Project: E-Commerce Sales Dashboard
+📊 Project: E-Commerce Sales Dashboard
 
-The **E-Commerce Sales Dashboard** is a powerful and intuitive dashboard built using **Microsoft Power BI**. It offers a comprehensive view of sales, profit, quantity, customer, payment mode, and product category data. The dashboard helps users analyze business performance, identify trends, and gain valuable insights through interactive visualizations and key performance indicators (KPIs).
+The E-Commerce Sales Dashboard is an interactive Power BI dashboard designed to analyze sales performance and customer behavior. It provides a comprehensive view of Sales, Profit, Quantity Sold, Average Order Value (AOV), Customer Performance, Product Categories, Payment Modes, and Regional Sales through dynamic visualizations and Key Performance Indicators (KPIs).
+
+The dashboard enables users to monitor business performance, identify sales trends, compare regional performance, and make data-driven decisions.
 
 ## 📷 Dashboard Preview
+
 <img width="781" height="439" alt="WhatsApp Image 2026-07-16 at 21 45 04" src="https://github.com/user-attachments/assets/aca16c23-252e-4db9-96ef-e576f0c80390" />
 
+✨ Dashboard Features
+💰 Total Sales Analysis
+📈 Profit Performance Tracking
+📦 Quantity Sold Analysis
+🛒 Average Order Value (AOV)
+🌍 State-wise Sales Analysis
+🏷️ Category-wise Sales & Quantity
+👥 Customer-wise Sales Analysis
+💳 Payment Mode Analysis
+📅 Monthly Profit Trends
+🎯 KPI Cards
+🔍 Interactive Filters & Slicers
+🛠️ Tools & Technologies
+Microsoft Power BI
+Power Query
+DAX (Data Analysis Expressions)
+Data Modeling
+Microsoft Excel
+📊 Key Performance Indicators (KPIs)
+KPI	Value
+Total Sales Amount	438K
+Total Profit	37K
+Total Quantity Sold	6K
+Average Order Value (AOV)	121K
+📈 Dashboard Insights
+Achieved 438K in total sales.
+Generated 37K in total profit.
+Sold over 6K products.
+Monitored Average Order Value (AOV) to evaluate customer purchasing behavior.
+Compared sales performance across different states and product categories.
+Analyzed customer purchasing patterns and preferred payment methods.
+Identified monthly profit trends to support business planning and decision-making.
+📂 Dataset
 
-## 📞 Contact Information
+The dashboard is built using an e-commerce sales dataset containing:
 
-If you have any questions, feedback, or collaboration opportunities, feel free to get in touch with me.
+Orders
+Customers
+Products
+Categories
+States
+Payment Modes
+Monthly Sales & Profit
+📂 Repository Structure
+E-Commerce-Dashboard-powerbi/
+│
+├── E-Commerce Dashboard.pbix
+├── Dashboard Screenshot.png
+└── README.md
+🚀 How to Use
+Clone or download this repository.
+Open E-Commerce Dashboard.pbix in Microsoft Power BI Desktop.
+Refresh the dataset if required.
+Explore the dashboard using interactive filters and slicers.
+🎯 Skills Demonstrated
+Data Cleaning
+Data Transformation
+Data Modeling
+Power Query
+DAX
+Sales Analytics
+KPI Development
+Dashboard Design
+Data Visualization
+Business Intelligence
+🔮 Future Enhancements
+Sales Forecasting
+Customer Segmentation
+Product Recommendation Analysis
+Year-over-Year Sales Comparison
+Regional Performance Dashboard
+Inventory Analytics
+👨‍💻 Author
 
-- 📧 Email: princeguraru9693@gmail.com
-- 💼 LinkedIn: https://www.linkedin.com/in/prince-kumar-273b7441a/
----
+Prince Kumar
 
-## 👨‍💻 Author
+Information Technology Student | Power BI Developer | Data Analytics Enthusiast
 
-**Prince Kumar**
+🌐 Connect With Me
 
-Information Technology Student | Power BI | Data Analytics | SQL
+GitHub: https://github.com/Prince95086
 
----
+LinkedIn: https://www.linkedin.com/in/prince-kumar-273b7441a/
 
-### 🌐 Connect with Me
-
-- GitHub: https://github.com/Prince95086
-- LinkedIn: https://www.linkedin.com/in/prince-kumar-273b7441a/
+⭐ If you found this project useful, please consider giving it a Star on GitHub!
